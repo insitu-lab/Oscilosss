@@ -1,0 +1,2 @@
+# Oscilosss
+Osciloscop for apple 
